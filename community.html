@@ -18,11 +18,47 @@
 <div class="below"><span>HOVER TO PLAY / TAP TO SELECT</span><span>01 — 04 &nbsp; / &nbsp; VIDEO ARCHIVE</span></div><footer class="footer"><span>PUBLICA AFFAIRES®</span><span>COMMUNITY / AN OPEN ARCHIVE</span><span>© 2026</span></footer></main>
 <script>
 (()=>{
-const buttons=[...document.querySelectorAll('.thumb')],preview=document.getElementById('preview'),poster=document.getElementById('poster'),player=document.getElementById('player'),name=document.getElementById('videoName'),status=document.getElementById('videoStatus');
-const names=['1.mov','2.mov','3.mov','4.mov'];let chosen=-1,seq=0;
-function select(i){if(i===chosen){if(player.paused)player.play().catch(()=>{});return}chosen=i;seq++;const current=seq;buttons.forEach((b,n)=>b.classList.toggle('active',n===i));poster.src=buttons[i].querySelector('img').src;name.textContent=`VIDEO 0${i+1} / 04`;status.textContent='LOADING';preview.classList.add('visible');preview.classList.remove('playing');player.pause();player.removeAttribute('src');player.load();player.src=names[i];player.muted=true;player.load();player.play().then(()=>{if(seq===current){preview.classList.add('playing');status.textContent='PLAYING / MUTED'}}).catch(()=>{if(seq===current)status.textContent='STILL / ADD '+names[i].toUpperCase()})}
-buttons.forEach((b,i)=>{b.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')select(i)});b.addEventListener('focus',()=>select(i));b.addEventListener('click',()=>select(i))});
-player.addEventListener('error',()=>{preview.classList.remove('playing');if(chosen>=0)status.textContent='STILL / ADD '+names[chosen].toUpperCase()});
-player.addEventListener('loadeddata',()=>{if(chosen>=0)status.textContent='READY / MUTED'});
+const buttons=[...document.querySelectorAll('.thumb')];
+const preview=document.getElementById('preview'),poster=document.getElementById('poster'),player=document.getElementById('player'),name=document.getElementById('videoName'),status=document.getElementById('videoStatus');
+const files=['1.mov','2.mov','3.mov','4.mov'];
+let selected=-1,request=0,touchSelected=false;
+function hide(){
+  request++;selected=-1;touchSelected=false;
+  buttons.forEach(b=>b.classList.remove('active'));
+  preview.classList.remove('visible','playing');
+  player.pause();player.removeAttribute('src');player.load();
+  poster.removeAttribute('src');
+}
+function show(i,fromTouch=false){
+  if(i===selected && preview.classList.contains('visible'))return;
+  request++;const token=request;selected=i;touchSelected=fromTouch;
+  buttons.forEach((b,n)=>b.classList.toggle('active',n===i));
+  poster.src=buttons[i].querySelector('img').src;
+  name.textContent=`VIDEO 0${i+1} / 04`;status.textContent='LOADING';
+  preview.classList.remove('playing');preview.classList.add('visible');
+  player.pause();player.removeAttribute('src');player.load();
+  player.src=files[i];player.muted=true;
+  player.play().then(()=>{
+    if(request===token){preview.classList.add('playing');status.textContent='PLAYING / MUTED'}
+  }).catch(()=>{
+    if(request===token)status.textContent='STILL / ADD '+files[i].toUpperCase();
+  });
+}
+buttons.forEach((b,i)=>{
+  b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')show(i)});
+  b.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')hide()});
+  b.addEventListener('focus',()=>{if(!matchMedia('(hover: hover)').matches)show(i,true)});
+  b.addEventListener('click',e=>{
+    if(matchMedia('(hover: hover)').matches){show(i);return;}
+    if(selected===i&&touchSelected){hide();b.blur()}else show(i,true);
+  });
+});
+document.addEventListener('pointerdown',e=>{
+  if(!matchMedia('(hover: hover)').matches && !e.target.closest('.thumb'))hide();
+});
+player.addEventListener('error',()=>{
+  preview.classList.remove('playing');if(selected>=0)status.textContent='STILL / ADD '+files[selected].toUpperCase();
+});
+player.addEventListener('loadeddata',()=>{if(selected>=0)status.textContent='READY / MUTED'});
 })();
 </script></body></html>

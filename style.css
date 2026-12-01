@@ -36,3 +36,73 @@ a { color:inherit; text-decoration:none; }
 .modal-close { position:absolute; top:20px; right:28px; color:white; background:transparent; border:0; font:36px Arial; cursor:pointer; }
 @media (max-width:650px) { .nav { font-size:9px; padding:0 12px; } .nav-left,.nav-right { min-width:38%; gap:9px; } .nav-center img { height:26px; width:20px; } .hero-logo { width:210px; max-width:64vw; } .gallery-fallback { grid-template-columns:repeat(2,1fr); gap:12px; } .gallery-help { font-size:8px; } .gallery-bottom { inset:auto 12px 20px; font-size:8px; } }
 @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} .hero-logo,.cursor-word {transition:none;} }
+
+/* TOUCH — Móvil: linterna por toque, cámara por desplazamiento */
+.touch-hint { display:none; position:absolute; z-index:5; bottom:48px; left:0; width:100%; text-align:center; pointer-events:none; font:10px/1.5 monospace; letter-spacing:.12em; color:rgba(255,255,255,.88); text-shadow:0 2px 8px #000; }
+.touch-hint span { padding:0 6px; }
+.mobile-help { display:none; }
+.gallery-view canvas { touch-action:pan-y; }
+.gallery-fallback a { touch-action:manipulation; }
+@media (hover:none), (pointer:coarse) {
+  .hero { cursor:auto; touch-action:pan-y; }
+  .touch-hint { display:block; }
+  .cursor-word { display:none; }
+  .desktop-help { display:none; }
+  .mobile-help { display:inline; }
+  .gallery-scroll { height:330svh; }
+  .gallery-help { top:79px; }
+  .hero-photo { background-position:49% center; }
+  .modal-close { min-width:44px; min-height:44px; }
+}
+@media (max-width:400px) {
+ .nav { font-size:8px; }
+ .nav-left,.nav-right { gap:7px; }
+ .nav-center img {height:23px;width:18px;}
+ .gallery-bottom {font-size:7px;}
+}
+
+/* V14: presentación expositiva y fallback si WebGL no está disponible */
+.gallery-scroll { height: 330vh; }
+.gallery-fallback[hidden] { display:none !important; }
+.gallery-fallback a { background:#6b1a24; padding:12px; box-shadow:inset 1px 1px 1px #a34854, inset -2px -2px 3px #320912; }
+.gallery-fallback span { font-family:Georgia,serif; font-size:clamp(15px,1.4vw,22px); text-shadow:-1px -1px #a94856,2px 2px #30080d;color:#741b29; }
+.gallery-view canvas { display:block; }
+@media (max-width:650px){.gallery-scroll{height:330svh}.gallery-fallback{gap:8px}.gallery-fallback a{padding:7px}}
+
+/* V15: fallback sin tarjetas; se conserva el aspecto de obra instalada */
+.gallery-fallback a { background:transparent; padding:0; box-shadow:none; }
+.gallery-fallback span { color:#c69a90; text-shadow:1px 1px #190b0c,-1px -1px #805c55; }
+
+/* V20 — Monograma PA más visible, sin modificar la tipografía general ni el logo de la portada */
+.nav { height:76px; }
+.nav-center { height:56px; }
+.nav-center img { height:50px; width:40px; object-fit:contain; }
+@media (max-width:650px) {
+  .nav { height:65px; }
+  .nav-center { height:45px; }
+  .nav-center img { height:38px; width:31px; }
+}
+
+
+/* V21 — ajustes finales: logo superior más grande y lectura más cercana al referente */
+.nav { height: 80px; }
+.nav-center { height: 64px; }
+.nav-center img { height: 60px; width: 48px; object-fit: contain; }
+.gallery-help { top: 82px; font-size: 10px; letter-spacing: .18em; }
+.gallery-bottom { font-size: 10px; }
+@media (max-width:650px) {
+  .nav { height: 68px; }
+  .nav-center { height: 50px; }
+  .nav-center img { height: 42px; width: 34px; }
+  .gallery-help { top: 74px; font-size: 8px; }
+}
+
+/* V22 — mayor presencia del logo de portada y del monograma, sin agrandar el menú */
+.hero-logo { width: clamp(220px, 30vw, 435px); max-width: 80vw; }
+.nav-center { height: 74px; }
+.nav-center img { height: 68px; width: 55px; object-fit: contain; }
+@media (max-width: 650px) {
+  .hero-logo { width: min(75vw, 310px); }
+  .nav-center { height: 56px; }
+  .nav-center img { height: 50px; width: 41px; }
+}
