@@ -1,0 +1,40 @@
+PUBLICA AFFAIRES — TERCIPELO CAFÉ 2K
+
+Material PBR procedural, inspirado en el referente de terciopelo café oscuro / ciruela.
+2048 × 2048 px; casi liso, fibras delicadas y sin pliegues grandes. Texturas tileables.
+
+ARCHIVOS
+velvet_color.jpg       — mapa de color (sRGB)
+velvet_normal.jpg      — normal map, convención OpenGL (lineal)
+velvet_roughness.jpg   — roughness map (lineal)
+velvet_height.jpg      — altura opcional (lineal); no usar si ya tienes normal y no necesitas desplazamiento
+velvet_preview.jpg     — vista de color a menor escala
+
+USO CON THREE.JS
+const loader = new THREE.TextureLoader();
+const color = loader.load('assets/textures/velvet/velvet_color.jpg');
+const normal = loader.load('assets/textures/velvet/velvet_normal.jpg');
+const roughness = loader.load('assets/textures/velvet/velvet_roughness.jpg');
+color.colorSpace = THREE.SRGBColorSpace;
+for (const tex of [color, normal, roughness]) {
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(2, 1);
+}
+const velvet = new THREE.MeshPhysicalMaterial({
+  map: color,
+  normalMap: normal,
+  normalScale: new THREE.Vector2(0.22, 0.22),
+  roughnessMap: roughness,
+  roughness: 0.96,
+  metalness: 0,
+  sheen: 1,
+  sheenColor: new THREE.Color('#9d777c'),
+  sheenRoughness: 0.85
+});
+
+NOTAS
+- Empieza probando con una luz lateral suave y luz ambiental tenue.
+- Para mejorar la textura de fibras, modifica normalScale poco a poco entre 0.12 y 0.35.
+- Si quieres el material aún más café o más oscuro, ajusta el color base, no las texturas de normal/roughness.
+- Al ser generado proceduralmente, no es una fotografía exacta de la muestra.
