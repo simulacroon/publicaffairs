@@ -12,9 +12,9 @@ a { color:inherit; text-decoration:none; }
 .nav a:hover { opacity:.6; }
 .hero { position:relative; height:100svh; min-height:480px; overflow:hidden; background:#060506; isolation:isolate; cursor:none; }
 .hero-photo,.hero-shade { position:absolute; inset:0; pointer-events:none; }
-.hero-photo { background-image:url('assets/origen.jpg'); background-size:cover; background-position:center 42%; mask-image:radial-gradient(circle 180px at 50% 50%, black 0%, rgba(0,0,0,.94) 29%, transparent 100%); -webkit-mask-image:radial-gradient(circle 180px at 50% 50%, black 0%, rgba(0,0,0,.94) 29%, transparent 100%); will-change:mask-image; }
+.hero-photo { background-image:url('assets/portada2.jpg'); background-size:cover; background-position:center 15%; mask-image:radial-gradient(circle 180px at 50% 50%, black 0%, rgba(0,0,0,.94) 29%, transparent 100%); -webkit-mask-image:radial-gradient(circle 180px at 50% 50%, black 0%, rgba(0,0,0,.94) 29%, transparent 100%); will-change:mask-image; }
 .hero-shade { background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.30)); }
-.hero-logo { position:absolute; width:clamp(155px,22vw,330px); height:auto; left:50%; top:50%; transform:translate(-50%,-50%); z-index:3; pointer-events:none; filter:brightness(0) invert(1); transition:filter 1.6s ease; }
+.hero-logo { position:absolute; width:clamp(140px,15w,220px); height:auto; left:50%; top:50%; transform:translate(-50%,-50%); z-index:3; pointer-events:none; filter:brightness(0) invert(1); transition:filter 1.6s ease; }
 .cursor-word { position:absolute; left:50%; top:60%; z-index:4; transform:translate(15px,14px); pointer-events:none; font:10px/1.2 monospace; letter-spacing:.13em; opacity:0; transition:opacity .45s; }
 .hero-year { position:absolute; bottom:23px; right:clamp(16px,2.5vw,48px); font:11px monospace; z-index:3; }
 .gallery-scroll { height:300svh; position:relative; background:var(--ink); }
@@ -98,7 +98,7 @@ a { color:inherit; text-decoration:none; }
 }
 
 /* V22 — mayor presencia del logo de portada y del monograma, sin agrandar el menú */
-.hero-logo { width: clamp(220px, 30vw, 435px); max-width: 80vw; }
+.hero-logo { width: clamp(150px, 18vw, 270px); max-width: 70vw; }
 .nav-center { height: 74px; }
 .nav-center img { height: 68px; width: 55px; object-fit: contain; }
 @media (max-width: 650px) {

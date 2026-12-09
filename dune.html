@@ -1,34 +1,138 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171112"><title>Dune — Publica Affaires</title>
-<link rel="icon" href="assets/monogram.png" type="image/png">
-<link rel="stylesheet" href="project.css"></head>
-<body class="project-page theme-dune">
-<header class="project-nav" aria-label="Navegación de Publica Affaires">
- <div class="project-nav-left"><a href="index.html#galeria">SERVICES</a><a href="community.html">COMMUNITY</a></div>
- <a class="brand-mark" href="index.html" aria-label="Publica Affaires — inicio"><img src="assets/monogram.png" alt="PA"></a>
- <div class="project-nav-right"><a href="index.html#galeria">GALLERY <span aria-hidden="true">↗</span></a></div>
-</header>
-<main>
- <section class="project-intro" aria-label="Presentación del proyecto">
-  <div class="intro-meta"><span>PUBLICA AFFAIRES / PROJECT 04</span><span>FASHION / DETAILS</span></div>
-  <h1>Dune</h1>
-  <div class="intro-bottom"><p>Materia, arquitectura y joyería.</p><a href="#foto-1">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
- </section>
- <section class="work-series" aria-label="Fotografías de Dune">
-   <figure class="work-image wide" id="foto-1">
-       <img src="assets/dune-editorial.jpg" alt="Dune — fotografía 1" loading="eager" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / DUNE</span><span>01 / 02</span></figcaption>
-     </figure><figure class="work-image " id="foto-2">
-       <img src="assets/dune-02.jpg" alt="Dune — fotografía 2" loading="lazy" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / DUNE</span><span>02 / 02</span></figcaption>
-     </figure>
- </section>
- <section class="end-panel" aria-label="Navegación a otros proyectos">
-  <span>PUBLICA AFFAIRES — SELECTED WORKS</span>
-  <div class="end-links"><a href="sand-and-solace.html" aria-label="Proyecto anterior: Sand and Solace">← Sand and Solace</a><a href="index.html#galeria">TODAS LAS OBRAS</a><a href="el-origen.html" aria-label="Siguiente proyecto: El origen">El origen →</a></div>
- </section>
-</main>
-<script src="project.js" defer></script>
-</body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#131813">
+  <meta name="description" content="Dune — estudio fotográfico interactivo de Publica Affaires.">
+  <title>Dune — Publica Affaires</title>
+  <link rel="icon" href="assets/monogram.webp" type="image/webp">
+  <link rel="stylesheet" href="project.css">
+  <script src="project.js" defer></script>
+</head>
+<body class="project-page theme-dune dune-page">
+  <nav class="dune-nav" aria-label="Navegación de Dune"><a href="index.html#galeria">← GALERÍA</a></nav>
+  <main id="dune-contenido">
+    <!-- 01 · DUNE COLOR / HERO · dune1.jpg -->
+    <section id="dune-color-hero" class="dune-color-hero dune-negative-stage" aria-labelledby="dune-title">
+      <img class="dune-hero-photo" src="assets/dune1.jpg" alt="Primer plano de manos y joyería plateada" loading="eager">
+      <img class="dune-hero-negative dune-negative-image" src="assets/dune1.jpg" alt="" aria-hidden="true">
+      <div class="dune-hero-shade" aria-hidden="true"></div>
+      <div class="dune-hero-type" data-dune-appear>
+        <h1 id="dune-title">dune.</h1>
+        <div class="dune-hero-vertical" aria-label="Información del editorial">
+          <p>UN ESTUDIO SOBRE LA FORMA, EL CUERPO Y LA MATERIA.</p>
+          <p>TEXTURA / METAL / PIEDRA / MOVIMIENTO</p>
+          <p>ARCHIVO VISUAL 004 — 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · DUNE COLOR / DUO · scroll continuo: negativo de una a otra -->
+    <section id="dune-color-duo" class="dune-color-duo" aria-label="Díptico fotográfico animado" style="--dune-duo-left:100;--dune-duo-right:0">
+      <div class="dune-duo-sticky">
+        <figure class="dune-duo-panel dune-duo-first dune-negative-stage" style="--dune-duo-neg:.44">
+          <img class="dune-duo-image" src="assets/dune2.jpg" loading="lazy" alt="Modelo de espaldas ante relieves de piedra">
+          <img class="dune-duo-image dune-negative-image" src="assets/dune2.jpg" alt="" aria-hidden="true">
+          <span class="dune-duo-sweep" aria-hidden="true"></span>
+          <figcaption><span>01 / STONE</span><span>DUNE / STUDY</span></figcaption>
+        </figure>
+        <figure class="dune-duo-panel dune-duo-second dune-negative-stage" style="--dune-duo-neg:0">
+          <img class="dune-duo-image" src="assets/dune3.jpg" loading="lazy" alt="Retrato en vestido oscuro junto al relieve arquitectónico">
+          <img class="dune-duo-image dune-negative-image" src="assets/dune3.jpg" alt="" aria-hidden="true">
+          <span class="dune-duo-sweep" aria-hidden="true"></span>
+          <figcaption><span>02 / BODY</span><span>PARIS / ARCHIVE</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 03 · DUNE COLOR / CENTER · laterales de textura sin juntas beige -->
+    <section id="dune-color-center" class="dune-color-center" aria-label="Última fotografía a color">
+      <div class="dune-center-layout">
+        <div class="dune-center-wing dune-negative-stage" aria-hidden="true" data-dune-appear>
+          <img src="assets/dune_texture_left.jpg" alt="" class="dune-center-wing-photo">
+          <img src="assets/dune_texture_left.jpg" alt="" class="dune-center-wing-photo dune-negative-image">
+          <span class="dune-wing-sweep"></span>
+        </div>
+        <figure class="dune-center-core" data-dune-appear>
+          <img src="assets/dune4.jpg" loading="lazy" alt="Dos modelos frente a un muro de relieves escultóricos">
+          <figcaption class="dune-center-caption">
+            <span>DUNE / EDITORIAL STUDY 004</span>
+            <span>PUBLICA AFFAIRES<br>ARCHIVO FOTOGRÁFICO<br>DIRECCIÓN CREATIVA — POR CONFIRMAR<br>FOTOGRAFÍA — POR CONFIRMAR<br>2026</span>
+          </figcaption>
+        </figure>
+        <div class="dune-center-wing dune-negative-stage" aria-hidden="true" data-dune-appear>
+          <img src="assets/dune_texture_right.jpg" alt="" class="dune-center-wing-photo">
+          <img src="assets/dune_texture_right.jpg" alt="" class="dune-center-wing-photo dune-negative-image">
+          <span class="dune-wing-sweep"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · DUNE BLANCO Y NEGRO · PRIMERA HORIZONTAL dune5.jpg -->
+    <section id="dune-bw-horizontal-01" class="dune-paper-story" aria-label="Fotografía horizontal bajo papel mantequilla">
+      <div class="dune-paper-sticky">
+        <div class="dune-paper-image" style="--dune-photo:url('assets/dune5.jpg')">
+          <img src="assets/dune5.jpg" alt="Fotografía en blanco y negro de una espalda y manos con anillos" loading="lazy">
+        </div>
+        <div class="dune-paper-overlay" aria-hidden="true">
+          <div class="dune-paper-print">
+            <p class="dune-paper-center-ink">[ NO. 05 ]<br>UN ESTUDIO DE LA MATERIA,<br>LA PRESENCIA Y LA HUELLA.<br>PUBLICA AFFAIRES / DUNE</p>
+            <p class="dune-paper-side-ink">DUNE / EDICIÓN 004 / ARCHIVO FOTOGRÁFICO</p>
+            <p class="dune-paper-footer-ink">PUBLICA AFFAIRES · 2026 · TEXTURAS, CUERPOS Y GESTOS · IMAGEN 05 / 08</p>
+          </div>
+        </div>
+        <button class="dune-paper-toggle" type="button" aria-label="Destapar la fotografía completa" aria-pressed="false">DESTAPAR +</button>
+      </div>
+    </section>
+
+    <!-- 05 · DUNE BLANCO Y NEGRO · VERTICAL EN MEDIO · dune6.jpg -->
+    <section id="dune-bw-vertical-02" class="dune-mono-editorial" aria-label="Fotografía vertical con columna editorial">
+      <div class="dune-editorial-copy" data-dune-appear>
+        <p>LA FORMA COMO HUELLA. EL CUERPO COMO SUPERFICIE. UNA EXPLORACIÓN DE LA TEXTURA, EL GESTO Y LA MEMORIA.</p>
+      </div>
+      <figure class="dune-editorial-image" data-dune-appear>
+        <img src="assets/dune6.jpg" alt="Retrato vertical de modelo de vestido blanco delante del relieve de piedra" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- 06 · DUNE BLANCO Y NEGRO · SEGUNDA HORIZONTAL dune7.jpg -->
+    <!-- Si dune7.jpg no existe, se muestra temporalmente dune5.jpg, sin renombrar el original. -->
+    <section id="dune-bw-horizontal-03" class="dune-paper-story" aria-label="Segunda fotografía horizontal bajo papel mantequilla">
+      <div class="dune-paper-sticky">
+        <div class="dune-paper-image" style="--dune-photo:url('assets/dune7.jpg')">
+          <img src="assets/dune7.jpg" data-dune-missing="dune7" data-fallback="assets/dune5.jpg" alt="Segunda fotografía horizontal del editorial Dune" loading="lazy">
+        </div>
+        <div class="dune-paper-overlay" aria-hidden="true">
+          <div class="dune-paper-print">
+            <p class="dune-paper-center-ink">DUNE / 07<br>EL CUERPO COMO PAISAJE.<br>ARCHIVO DE TEXTURAS Y GESTOS.<br>PUBLICA AFFAIRES</p>
+            <p class="dune-paper-side-ink">DUNE / EDICIÓN 004 / ARCHIVO FOTOGRÁFICO</p>
+            <p class="dune-paper-footer-ink">PUBLICA AFFAIRES · 2026 · ESTUDIO FOTOGRÁFICO · IMAGEN 07 / 08</p>
+          </div>
+        </div>
+        <button class="dune-paper-toggle" type="button" aria-label="Destapar la fotografía completa" aria-pressed="false">DESTAPAR +</button>
+      </div>
+    </section>
+
+    <!-- 07 · DUNE / CRÉDITOS · dune8.jpg · solo miniatura izquierda se ve nítida -->
+    <section id="dune-bw-final-section" class="dune-bw-final-section" aria-label="Archivo final y créditos">
+      <aside class="dune8-editorial-sidebar">
+        <div class="dune8-sidebar-top">
+          <p class="dune8-sidebar-text">PUBLICA AFFAIRES — DUNE — EDICIÓN 004 — 2026<br>ESTUDIO DEL CUERPO, EL GESTO Y LOS MATERIALES.<br>FOTOGRAFÍA / POR CONFIRMAR<br>DIRECCIÓN CREATIVA / POR CONFIRMAR</p><span>01</span>
+        </div>
+        <div class="dune8-sidebar-thumb"><img src="assets/dune8.jpg" alt="Fotografía final nítida en miniatura" loading="lazy"><span>08</span></div>
+        <div class="dune8-sidebar-middle"><p class="dune8-sidebar-text">ARCHIVO 08 / 08<br>IMAGEN ORIGINAL — PUBLICA AFFAIRES<br>FOTOGRAFÍA / POR CONFIRMAR</p><span>06</span></div>
+        <div class="dune8-sidebar-bottom">
+          <p class="dune8-sidebar-text">DUNE / CRÉDITOS<br>STYLING — POR CONFIRMAR<br>PRODUCCIÓN — POR CONFIRMAR<br>© 2026 PUBLICA AFFAIRES</p>
+          <div class="dune8-barcode" aria-hidden="true"></div>
+          <a href="index.html#galeria" aria-label="Volver a la galería">← GALERÍA</a>
+        </div>
+      </aside>
+      <div class="dune8-paper-image-block" aria-label="Fotografía final grande permanentemente cubierta por papel mantequilla">
+        <img class="dune8-paper-image" src="assets/dune8.jpg" alt="Fotografía final desenfocada detrás de papel translúcido" loading="lazy">
+        <div class="dune8-paper-overlay" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,31 +1,65 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171112"><title>El origen — Publica Affaires</title>
-<link rel="icon" href="assets/monogram.png" type="image/png">
-<link rel="stylesheet" href="project.css"></head>
-<body class="project-page theme-origin">
-<header class="project-nav" aria-label="Navegación de Publica Affaires">
- <div class="project-nav-left"><a href="index.html#galeria">SERVICES</a><a href="community.html">COMMUNITY</a></div>
- <a class="brand-mark" href="index.html" aria-label="Publica Affaires — inicio"><img src="assets/monogram.png" alt="PA"></a>
- <div class="project-nav-right"><a href="index.html#galeria">GALLERY <span aria-hidden="true">↗</span></a></div>
-</header>
-<main>
- <section class="project-intro" aria-label="Presentación del proyecto">
-  <div class="intro-meta"><span>PUBLICA AFFAIRES / PROJECT 01</span><span>PORTRAIT / EDITORIAL</span></div>
-  <h1>El origen</h1>
-  <div class="intro-bottom"><p>Retrato, tela y movimiento.</p><a href="#foto-1">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
- </section>
- <section class="work-series" aria-label="Fotografías de El origen">
-   <figure class="work-image " id="foto-1">
-       <img src="assets/origen-editorial.jpg" alt="El origen — fotografía 1" loading="eager" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / EL ORIGEN</span><span>01 / 01</span></figcaption>
-     </figure>
- </section>
- <section class="end-panel" aria-label="Navegación a otros proyectos">
-  <span>PUBLICA AFFAIRES — SELECTED WORKS</span>
-  <div class="end-links"><a href="dune.html" aria-label="Proyecto anterior: Dune">← Dune</a><a href="index.html#galeria">TODAS LAS OBRAS</a><a href="liet-launch.html" aria-label="Siguiente proyecto: Liet Launch">Liet Launch →</a></div>
- </section>
-</main>
-<script src="project.js" defer></script>
-</body></html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f0ebe2">
+  <title>El origen — Publica Affaires</title>
+  <link rel="icon" href="assets/monogram.webp" type="image/webp">
+  <link rel="stylesheet" href="project.css">
+  <script src="project.js" defer></script>
+</head>
+<body class="project-page theme-origin origin-editorial">
+  <nav class="origin-rail" aria-label="Navegación">
+    <a href="index.html#galeria">PROYECTOS</a>
+    <a href="index.html#galeria">GALERÍA</a>
+    <a href="#creditos">CRÉDITOS</a>
+    <a href="community.html">COMMUNITY</a>
+  </nav>
+  <main id="principal">
+    <section class="origin-cover" aria-label="Fotografía de El origen">
+      <figure class="origin-portrait">
+        <span class="origin-monogram" aria-hidden="true"></span>
+        <button class="origin-expand" type="button" aria-label="Ampliar fotografía de El origen">
+          <picture>
+            
+            <img src="assets/origen.jpg" alt="Retrato de perfil con blusa crema sobre drapeado rojo" fetchpriority="high">
+          </picture>
+        </button>
+      </figure>
+    </section>
+
+    <section class="origin-film" id="pelicula" aria-label="Video El origen">
+      <video id="originVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/origen.jpg" aria-label="El origen — película editorial">
+        <source src="assets/origen-editorial.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <p class="origin-video-message" hidden>Agrega <code>assets/origen-editorial.mp4</code> para reproducir el video.</p>
+    </section>
+
+    <section class="origin-credits" id="creditos" aria-label="Créditos de El origen">
+      <svg class="origin-thread" viewBox="0 0 1400 660" preserveAspectRatio="none" aria-hidden="true"><path d="M-80 500 C150 440 290 75 545 95 S965 510 1285 120 S1490 80 1530 130"/></svg>
+      <div class="origin-credits-inner">
+        <p class="origin-credit-intro">PUBLICA AFFAIRES / ARCHIVO N.º 001</p>
+        <h1>El origen</h1>
+        <p class="origin-credit-summary">Una exploración visual del retrato, el tejido y el movimiento.</p>
+        <dl class="origin-credit-list">
+          <div><dt>PROYECTO</dt><dd>El origen</dd></div>
+          <div><dt>DIRECCIÓN CREATIVA</dt><dd>Por confirmar</dd></div>
+          <div><dt>FOTOGRAFÍA</dt><dd>Por confirmar</dd></div>
+          <div><dt>STYLING</dt><dd>Por confirmar</dd></div>
+          <div><dt>PRODUCCIÓN</dt><dd>Por confirmar</dd></div>
+          <div><dt>VIDEO</dt><dd>Origen editorial</dd></div>
+          <div><dt>AÑO</dt><dd>2026 (provisional)</dd></div>
+        </dl>
+        <div class="origin-stamp">PA / ARCHIVE</div>
+        <a class="origin-return" href="index.html#galeria">VOLVER A LA GALERÍA ↗</a>
+      </div>
+    </section>
+  </main>
+  <dialog class="origin-lightbox" aria-label="Fotografía ampliada de El origen">
+    <button type="button" class="origin-lightbox-close" aria-label="Cerrar fotografía">×</button>
+    <picture><img src="assets/origen.jpg" alt="El origen — fotografía ampliada"></picture>
+  </dialog>
+</body>
+</html>

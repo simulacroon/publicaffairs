@@ -1,31 +1,169 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171112"><title>Liet Launch — Publica Affaires</title>
-<link rel="icon" href="assets/monogram.png" type="image/png">
-<link rel="stylesheet" href="project.css"></head>
-<body class="project-page theme-liet">
-<header class="project-nav" aria-label="Navegación de Publica Affaires">
- <div class="project-nav-left"><a href="index.html#galeria">SERVICES</a><a href="community.html">COMMUNITY</a></div>
- <a class="brand-mark" href="index.html" aria-label="Publica Affaires — inicio"><img src="assets/monogram.png" alt="PA"></a>
- <div class="project-nav-right"><a href="index.html#galeria">GALLERY <span aria-hidden="true">↗</span></a></div>
-</header>
-<main>
- <section class="project-intro" aria-label="Presentación del proyecto">
-  <div class="intro-meta"><span>PUBLICA AFFAIRES / PROJECT 02</span><span>FASHION / PORTRAIT</span></div>
-  <h1>Liet Launch</h1>
-  <div class="intro-bottom"><p>Flores, volumen y una composición pictórica.</p><a href="#foto-1">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
- </section>
- <section class="work-series" aria-label="Fotografías de Liet Launch">
-   <figure class="work-image " id="foto-1">
-       <img src="assets/liet-editorial.jpg" alt="Liet Launch — fotografía 1" loading="eager" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / LIET LAUNCH</span><span>01 / 01</span></figcaption>
-     </figure>
- </section>
- <section class="end-panel" aria-label="Navegación a otros proyectos">
-  <span>PUBLICA AFFAIRES — SELECTED WORKS</span>
-  <div class="end-links"><a href="el-origen.html" aria-label="Proyecto anterior: El origen">← El origen</a><a href="index.html#galeria">TODAS LAS OBRAS</a><a href="sand-and-solace.html" aria-label="Siguiente proyecto: Sand and Solace">Sand and Solace →</a></div>
- </section>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#e9e9e7">
+  <title>Liet Launch — Publica Affaires</title>
+  <link rel="icon" href="assets/monogram.webp" type="image/webp">
+  <link rel="stylesheet" href="project.css">
+  <script src="project.js" defer></script>
+</head>
+<body class="project-page theme-liet liet-editorial liet-layout-v4 liet-redesign liet-motion-v7 liet-motion-v8 liet-motion-v9 liet-motion-v10">
+<main class="liet-main">
+  <!-- Portada tipográfica a color y atmósfera superior continua -->
+  <section class="liet-opening" aria-label="Portada de Liet Launch">
+    <a class="liet-opening-back" href="index.html#galeria" aria-label="Volver a la galería">←</a>
+    <div class="liet-opening-title" aria-label="Liet Launch"><span>L</span><span>I</span><span>E</span><span>T</span><span class="liet-space" aria-hidden="true"></span><span>L</span><span>A</span><span>U</span><span>N</span><span>C</span><span>H</span></div>
+    <div class="liet-opening-portrait" aria-hidden="true"></div>
+    <div class="liet-opening-words" aria-hidden="true">
+      <span>THE</span>
+      <span>ART</span>
+      <span>OF</span>
+      <span>GESTURE</span>
+      <!-- Notas editoriales flotantes: JS las copia en la capa nítida global. -->
+      <div class="liet-intro-notes" aria-hidden="true">
+        <p class="liet-intro-note liet-note-a"><span>01</span><span>A STUDY OF<br>LIGHT AND FORM</span></p>
+        <p class="liet-intro-note liet-note-b"><span>02</span><span>FABRIC / BODY<br>AND GESTURE</span></p>
+        <p class="liet-intro-note liet-note-c"><span>03</span><span>BETWEEN MOTION<br>AND STILLNESS</span></p>
+        <p class="liet-intro-note liet-note-d"><span>04</span><span>SOFT STRUCTURES<br>IN THE FRAME</span></p>
+        <p class="liet-intro-note liet-note-e"><span>LIET LAUNCH</span><span>VISUAL NOTES / 01—04</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuatro fotografías verticales en scroll: texto central aparece después de la foto. -->
+  <section class="liet-scroll-stage" id="foto-01" style="--stage:1" aria-label="Fotografía 01 de Liet Launch">
+    <div class="liet-scroll-panel">
+      <div class="liet-panel-meta"><span>PUBLICA AFFAIRES / LIET LAUNCH</span><span>01 — 04</span></div>
+      <div class="liet-panel-body">
+        <div class="liet-aside liet-aside-left"><span>01 / 04</span><span>THE EDITORIAL ARCHIVE</span></div>
+        <figure class="liet-photo-figure">
+          <div class="liet-portrait" style="--photo:url('assets/IMG_1469.jpeg')" aria-label="Fotografía 01 a color, con desenfoque gradual superior que el cursor permite revelar">
+            <div class="liet-portrait-clear" aria-hidden="true"></div>
+            <div class="liet-type-layer" aria-hidden="true">
+              <div class="liet-type-middle"><span>[01]</span><span>THE STUDY OF THE GESTURE</span></div>
+            </div>
+            <span class="liet-spot-marker" aria-hidden="true">+</span>
+          </div>
+          <figcaption class="liet-caption">
+            <span>COLOR STUDY / 01</span>
+            <div class="liet-chapter-colors" style="background:linear-gradient(180deg,#9f8365 0%,#d5c4a9 25%,#efdfd2 50%,#859176 75%,#302c24 100%)" role="img" aria-label="Paleta de colores de la fotografía 01"></div>
+          </figcaption>
+        </figure>
+        <div class="liet-aside liet-aside-right"><span>GESTURE</span><span>FABRIC</span><span>FORM</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="liet-scroll-stage" id="foto-02" style="--stage:2" aria-label="Fotografía 02 de Liet Launch">
+    <div class="liet-scroll-panel">
+      <div class="liet-panel-meta"><span>PUBLICA AFFAIRES / LIET LAUNCH</span><span>02 — 04</span></div>
+      <div class="liet-panel-body">
+        <div class="liet-aside liet-aside-left"><span>02 / 04</span><span>THE EDITORIAL ARCHIVE</span></div>
+        <figure class="liet-photo-figure">
+          <div class="liet-portrait" style="--photo:url('assets/LIET006.png')" aria-label="Fotografía 02 a color, con desenfoque gradual superior que el cursor permite revelar">
+            <div class="liet-portrait-clear" aria-hidden="true"></div>
+            <div class="liet-type-layer" aria-hidden="true">
+              <div class="liet-type-middle"><span>[02]</span><span>THE TEXTURE OF A MOMENT</span></div>
+            </div>
+            <span class="liet-spot-marker" aria-hidden="true">+</span>
+          </div>
+          <figcaption class="liet-caption">
+            <span>COLOR STUDY / 02</span>
+            <div class="liet-chapter-colors" style="background:linear-gradient(180deg,#34442f 0%,#879676 25%,#dbd3b6 50%,#eacfc8 75%,#a68478 100%)" role="img" aria-label="Paleta de colores de la fotografía 02"></div>
+          </figcaption>
+        </figure>
+        <div class="liet-aside liet-aside-right"><span>GESTURE</span><span>FABRIC</span><span>FORM</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="liet-scroll-stage" id="foto-03" style="--stage:3" aria-label="Fotografía 03 de Liet Launch">
+    <div class="liet-scroll-panel">
+      <div class="liet-panel-meta"><span>PUBLICA AFFAIRES / LIET LAUNCH</span><span>03 — 04</span></div>
+      <div class="liet-panel-body">
+        <div class="liet-aside liet-aside-left"><span>03 / 04</span><span>THE EDITORIAL ARCHIVE</span></div>
+        <figure class="liet-photo-figure">
+          <div class="liet-portrait" style="--photo:url('assets/LIET207.png')" aria-label="Fotografía 03 a color, con desenfoque gradual superior que el cursor permite revelar">
+            <div class="liet-portrait-clear" aria-hidden="true"></div>
+            <div class="liet-type-layer" aria-hidden="true">
+              <div class="liet-type-middle"><span>[03]</span><span>A PAUSE BETWEEN FORMS</span></div>
+            </div>
+            <span class="liet-spot-marker" aria-hidden="true">+</span>
+          </div>
+          <figcaption class="liet-caption">
+            <span>COLOR STUDY / 03</span>
+            <div class="liet-chapter-colors" style="background:linear-gradient(180deg,#35302b 0%,#798678 25%,#c8c3ae 50%,#ede0c7 75%,#938673 100%)" role="img" aria-label="Paleta de colores de la fotografía 03"></div>
+          </figcaption>
+        </figure>
+        <div class="liet-aside liet-aside-right"><span>GESTURE</span><span>FABRIC</span><span>FORM</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="liet-scroll-stage" id="foto-04" style="--stage:4" aria-label="Fotografía 04 de Liet Launch">
+    <div class="liet-scroll-panel">
+      <div class="liet-panel-meta"><span>PUBLICA AFFAIRES / LIET LAUNCH</span><span>04 — 04</span></div>
+      <div class="liet-panel-body">
+        <div class="liet-aside liet-aside-left"><span>04 / 04</span><span>THE EDITORIAL ARCHIVE</span></div>
+        <figure class="liet-photo-figure">
+          <div class="liet-portrait" style="--photo:url('assets/LIET301.png')" aria-label="Fotografía 04 a color, con desenfoque gradual superior que el cursor permite revelar">
+            <div class="liet-portrait-clear" aria-hidden="true"></div>
+            <div class="liet-type-layer" aria-hidden="true">
+              <div class="liet-type-middle"><span>[04]</span><span>AN INTIMATE ARCHITECTURE</span></div>
+            </div>
+            <span class="liet-spot-marker" aria-hidden="true">+</span>
+          </div>
+          <figcaption class="liet-caption">
+            <span>COLOR STUDY / 04</span>
+            <div class="liet-chapter-colors" style="background:linear-gradient(180deg,#4c4d40 0%,#899a87 25%,#e7e2d2 50%,#f1cd92 75%,#b57f5e 100%)" role="img" aria-label="Paleta de colores de la fotografía 04"></div>
+          </figcaption>
+        </figure>
+        <div class="liet-aside liet-aside-right"><span>GESTURE</span><span>FABRIC</span><span>FORM</span></div>
+      </div>
+    </div>
+  </section>
+
+    <section class="liet-archive117" id="creditos" aria-label="Créditos y archivo visual">
+      <div class="liet-archive-copy liet-archive-copy-top">
+        <p>LIET LAUNCH — serie editorial sobre forma, gesto, textura y presencia.</p>
+        <p>Una exploración del cuerpo y la materia desde el retrato.</p>
+      </div>
+
+      <div class="liet-archive-center">
+        <button type="button" class="liet-thumb" aria-label="Ampliar fotografía 01"><img src="assets/IMG_1469.jpeg" alt="Fotografía 01 miniatura"></button>
+        <button type="button" class="liet-thumb" aria-label="Ampliar fotografía 02"><img src="assets/LIET006.png" alt="Fotografía 02 miniatura"></button>
+        <button type="button" class="liet-thumb" aria-label="Ampliar fotografía 03"><img src="assets/LIET207.png" alt="Fotografía 03 miniatura"></button>
+        <button type="button" class="liet-thumb" aria-label="Ampliar fotografía 04"><img src="assets/LIET301.png" alt="Fotografía 04 miniatura"></button>
+      </div>
+
+      <div class="liet-archive-copy liet-archive-copy-bottom">
+        <p>DIRECCIÓN CREATIVA — POR CONFIRMAR.</p>
+        <p>FOTOGRAFÍA — POR CONFIRMAR.</p>
+        <p>VESTUARIO — POR CONFIRMAR.</p>
+        <p>PUBLICA AFFAIRES — 2026.</p>
+      </div>
+
+      <span class="liet-archive-mark" aria-hidden="true">+ ×</span>
+    </section>
+
+    <footer class="liet-footer">
+      <a href="el-origen.html">← EL ORIGEN</a>
+      <a href="index.html#galeria">TODAS LAS OBRAS</a>
+      <a href="sand-and-solace.html">SAND AND SOLACE →</a>
+    </footer>
+
+  <dialog class="liet-lightbox" aria-label="Fotografía ampliada">
+    <button type="button" class="liet-close" aria-label="Cerrar">×</button>
+    <img alt="">
+  </dialog>
 </main>
-<script src="project.js" defer></script>
-</body></html>
+<!-- La capa existe a escala de página, desde la portada hasta los créditos. -->
+<div class="liet-mist" aria-hidden="true"></div>
+<div class="liet-global-copy" aria-hidden="true">
+  <div class="liet-global-hero"></div>
+  <div class="liet-global-photo-copy"><div class="liet-type-layer"></div></div>
+</div>
+</body>
+</html>

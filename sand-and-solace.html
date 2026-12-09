@@ -1,34 +1,136 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171112"><title>Sand and Solace — Publica Affaires</title>
-<link rel="icon" href="assets/monogram.png" type="image/png">
-<link rel="stylesheet" href="project.css"></head>
-<body class="project-page theme-sand">
-<header class="project-nav" aria-label="Navegación de Publica Affaires">
- <div class="project-nav-left"><a href="index.html#galeria">SERVICES</a><a href="community.html">COMMUNITY</a></div>
- <a class="brand-mark" href="index.html" aria-label="Publica Affaires — inicio"><img src="assets/monogram.png" alt="PA"></a>
- <div class="project-nav-right"><a href="index.html#galeria">GALLERY <span aria-hidden="true">↗</span></a></div>
-</header>
-<main>
- <section class="project-intro" aria-label="Presentación del proyecto">
-  <div class="intro-meta"><span>PUBLICA AFFAIRES / PROJECT 03</span><span>PORTRAIT / BLACK & WHITE</span></div>
-  <h1>Sand and Solace</h1>
-  <div class="intro-bottom"><p>Una serie en blanco y negro: manos, joyería y gestos.</p><a href="#foto-1">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
- </section>
- <section class="work-series" aria-label="Fotografías de Sand and Solace">
-   <figure class="work-image " id="foto-1">
-       <img src="assets/sand-editorial.jpg" alt="Sand and Solace — fotografía 1" loading="eager" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / SAND AND SOLACE</span><span>01 / 02</span></figcaption>
-     </figure><figure class="work-image " id="foto-2">
-       <img src="assets/sand-02.jpg" alt="Sand and Solace — fotografía 2" loading="lazy" decoding="async" />
-       <figcaption><span>PUBLICA AFFAIRES / SAND AND SOLACE</span><span>02 / 02</span></figcaption>
-     </figure>
- </section>
- <section class="end-panel" aria-label="Navegación a otros proyectos">
-  <span>PUBLICA AFFAIRES — SELECTED WORKS</span>
-  <div class="end-links"><a href="liet-launch.html" aria-label="Proyecto anterior: Liet Launch">← Liet Launch</a><a href="index.html#galeria">TODAS LAS OBRAS</a><a href="dune.html" aria-label="Siguiente proyecto: Dune">Dune →</a></div>
- </section>
-</main>
-<script src="project.js" defer></script>
-</body></html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08121e">
+  <meta name="description" content="Sand and Solace — editorial audiovisual interactivo de Publica Affaires.">
+  <title>Sand and Solace — Publica Affaires · V8</title>
+  <link rel="icon" href="assets/monogram.webp" type="image/webp">
+  <link rel="stylesheet" href="project.css">
+  <script src="project.js" defer></script>
+</head>
+<body class="project-page theme-sand sand-page sand-v3 sand-v4 sand-v5 sand-v6 sand-v7 sand-v8">
+  <nav class="sand-navigation" aria-label="Navegación del proyecto">
+    <a class="sand-back" href="index.html#galeria" aria-label="Regresar a la galería">← <span>GALERÍA</span></a>
+  </nav>
+  <main id="contenido">
+    <!-- 01 · Entrada progresiva: oscuridad → fragmentos horizontales → ventana de video vertical. -->
+    <section class="sand-intro" id="inicio" aria-label="Introducción cinematográfica">
+      <div class="sand-intro-sticky">
+        <div class="sand-intro-atmosphere" aria-hidden="true"></div>
+        <div class="sand-intro-glow" aria-hidden="true"></div>
+        <div class="sand-intro-strip" aria-hidden="true">
+          <div class="sand-film-slice"><video class="sand-video sand-slice-video" muted autoplay playsinline loop preload="metadata" data-offset="0"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video></div>
+          <div class="sand-film-slice"><video class="sand-video sand-slice-video" muted autoplay playsinline loop preload="metadata" data-offset="4.7"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video></div>
+          <div class="sand-film-slice"><video class="sand-video sand-slice-video" muted autoplay playsinline loop preload="metadata" data-offset="9.4"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video></div>
+          <div class="sand-film-slice"><video class="sand-video sand-slice-video" muted autoplay playsinline loop preload="metadata" data-offset="14.1"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video></div>
+          <div class="sand-film-slice"><video class="sand-video sand-slice-video" muted autoplay playsinline loop preload="metadata" data-offset="18.8"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video></div>
+        </div>
+        <div class="sand-intro-window" aria-hidden="true">
+          <video class="sand-video" muted autoplay playsinline loop preload="metadata" data-offset="7.6"><source src="assets/sandsolace.mp4" type="video/mp4"><source src="assets/sandsolace.mov" type="video/quicktime"></video>
+        </div>
+        <div class="sand-intro-edge" aria-hidden="true"></div>
+        <!-- Sin título en la intro: solo una nota editorial muy pequeña, que aparece después. -->
+        <p class="sand-intro-note sand-micro">PUBLICA AFFAIRES / 03<br>EDITORIAL STUDY — 2026</p>
+      </div>
+    </section>
+
+    <!-- 02 · Fotografía pequeña abajo que crece a pantalla completa.
+         El scroll revela S, A, N, D... por separado; cada letra se desplaza
+         y disminuye de tamaño sin superponerse con las otras. -->
+    <section class="sand-title-story" id="titulo" aria-labelledby="sand-title-heading">
+      <h1 class="sand-sr-only" id="sand-title-heading">Sand and Solace</h1>
+      <div class="sand-title-sticky">
+        <div class="sand-title-photo-frame">
+          <img src="assets/sand1.jpg" alt="Mano con uñas plateadas y vestido blanco en una atmósfera de arena oscura" loading="eager">
+        </div>
+        <div class="sand-title-marquee" aria-hidden="true"><div class="sand-marquee-track"></div></div>
+        <p class="sand-title-assembled" aria-hidden="true"></p>
+      </div>
+    </section>
+
+    <!-- 03 · Tríptico pantalla completa. La central está nítida de entrada;
+         mouse/focus/tap revelan temporalmente otra y el resto vuelve a blur. -->
+    <section class="sand-triptych-section" id="fotografias" aria-label="Tres fotografías para descubrir">
+      <div class="sand-triptych" role="group" aria-label="Desliza el cursor o toca una fotografía para descubrirla">
+        <button class="sand-reveal-card" type="button" aria-label="Descubrir fotografía uno, The Touch" aria-pressed="false">
+          <img src="assets/sand2.jpg" alt="Manos con anillos y uñas metálicas" loading="lazy">
+          <span class="sand-card-caption"><span class="sand-micro">[01]</span><span class="sand-micro">THE TOUCH</span></span>
+        </button>
+        <button class="sand-reveal-card is-active" type="button" aria-label="Descubrir fotografía dos, The Gaze" aria-pressed="true">
+          <img src="assets/sand3.jpg" alt="Primer plano de un retrato con joyería y uñas metálicas" loading="lazy">
+          <span class="sand-card-caption"><span class="sand-micro">[02]</span><span class="sand-micro">THE GAZE</span></span>
+        </button>
+        <button class="sand-reveal-card" type="button" aria-label="Descubrir fotografía tres, The Form" aria-pressed="false">
+          <img src="assets/sand4.jpg" alt="Tela blanca y gestos de manos con joyas plateadas" loading="lazy">
+          <span class="sand-card-caption"><span class="sand-micro">[03]</span><span class="sand-micro">THE FORM</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 04–06 · Un ÚNICO escenario sticky: todas las fotos se solapan.
+         Las verticales se muestran ENTERAS al entrar y crecen hasta cubrir
+         el viewport; el scroll sigue recorriendo cada imagen en vertical. -->
+    <section class="sand-flow-story" id="secuencia" aria-label="Narrativa fotográfica continua de Sand and Solace">
+      <div class="sand-flow-sticky">
+        <figure class="sand-flow-back sand-flow-five" aria-label="Fotografía de las dos modelos desde arriba">
+          <img src="assets/sand5.jpg" alt="Dos modelos vistas desde arriba con las manos extendidas" loading="lazy">
+        </figure>
+        <figure class="sand-flow-wide sand-flow-six" aria-label="Segunda fotografía horizontal">
+          <img src="assets/sand6.jpg" alt="Dos modelos en una composición cenital" loading="lazy">
+        </figure>
+        <figure class="sand-flow-small sand-flow-five-one" aria-label="Retrato vertical de las dos modelos">
+          <img src="assets/sand5-1.jpg" alt="Retrato vertical completo de las dos modelos" loading="lazy">
+        </figure>
+        <figure class="sand-flow-portrait sand-flow-seven-one" data-start="3.65" data-full="5.05" data-end="6.20">
+          <img src="assets/sand7-1.jpg" alt="Retrato blanco y negro, manos y uñas escultóricas" loading="lazy" width="1365" height="2048">
+        </figure>
+        <figure class="sand-flow-portrait sand-flow-seven" data-start="5.92" data-full="7.22" data-end="8.32">
+          <img src="assets/sand7.jpg" alt="Retrato monocromático con manos sobre cuello y hombro" loading="lazy" width="1366" height="2048">
+        </figure>
+        <figure class="sand-flow-portrait sand-flow-eight" data-start="8.03" data-full="9.43" data-end="10.72">
+          <img src="assets/sand8.jpg" alt="Modelo sobre dunas oscuras con vestido claro" loading="lazy" width="1366" height="2048">
+        </figure>
+        <figure class="sand-flow-portrait sand-flow-nine" data-start="10.42" data-full="11.85" data-end="13.94">
+          <img src="assets/sand9.jpg" alt="Modelo de perfil en un paisaje azul profundo" loading="lazy" width="1366" height="2048">
+        </figure>
+        <div class="sand-flow-caption sand-micro" aria-hidden="true"><span>PUBLICA AFFAIRES / 03</span><span class="sand-flow-caption-right">GESTURE · LIGHT · STILLNESS</span></div>
+      </div>
+    </section>
+
+    <!-- 07 · Créditos SOBRE EL VIDEO FINAL. Fuente principal 1029.mp4;
+         sandsolace.mp4 es respaldo temporal si aún no agregaste 1029.mp4. -->
+    <section class="sand-credits" id="creditos" aria-labelledby="sand-credits-title">
+      <div class="sand-credits-atmosphere" aria-hidden="true"></div>
+      <video class="sand-credits-video" autoplay muted playsinline loop preload="metadata"
+             poster="assets/sand9.jpg" aria-hidden="true" tabindex="-1">
+        <source src="assets/1029.mp4" type="video/mp4">
+        <source src="assets/sandsolace.mp4" type="video/mp4">
+      </video>
+      <div class="sand-credits-layout">
+        <p class="sand-credits-index sand-micro sand-credit-reveal">PUBLICA AFFAIRES / 03<br>EDITORIAL ARCHIVE — 2026</p>
+        <div class="sand-credits-content">
+          <p class="sand-credits-eyebrow sand-micro sand-credit-reveal">FILM / 03 — CREDITS</p>
+          <h2 id="sand-credits-title" class="sand-credit-reveal">SAND AND SOLACE</h2>
+          <p class="sand-credits-description sand-credit-reveal">Un estudio de luz, sombra, textura y gesto.</p>
+          <dl class="sand-credits-list">
+            <div class="sand-credit-reveal"><dt>PROYECTO</dt><dd>Sand and Solace</dd></div>
+            <div class="sand-credit-reveal"><dt>DIRECCIÓN CREATIVA</dt><dd>Por confirmar</dd></div>
+            <div class="sand-credit-reveal"><dt>FOTOGRAFÍA</dt><dd>Por confirmar</dd></div>
+            <div class="sand-credit-reveal"><dt>STYLING</dt><dd>Por confirmar</dd></div>
+            <div class="sand-credit-reveal"><dt>VIDEO</dt><dd>1029 / Sandsolace</dd></div>
+            <div class="sand-credit-reveal"><dt>AÑO</dt><dd>2026</dd></div>
+          </dl>
+          <p class="sand-credits-footnote sand-micro sand-credit-reveal">PUBLICA AFFAIRES — ARCHIVO 003</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="sand-footer">
+    <a href="liet-launch.html">← LIET LAUNCH</a>
+    <a href="index.html#galeria">VOLVER A LA GALERÍA</a>
+    <a href="dune.html">DUNE →</a>
+  </footer>
+</body>
+</html>
